@@ -1,0 +1,2 @@
+timestamp,batch_id,temperature,pressure,uptime_ratio,actual_cycle_time_sec,good_parts,total_parts,oee
+2025-11-25T21:24:42Z,ALERT-001,999.0,9.9,0.10,99.9,5,100,0.05

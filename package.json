@@ -1,0 +1,19 @@
+{
+  "name": "manufacturing-sensor-demo",
+  "version": "1.0.0",
+  "description": "End-to-end modern data lake pattern used in manufacturing:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-iam": "^3.939.0",
+    "dotenv": "^17.2.3",
+    "imap-simple": "^5.1.0",
+    "puppeteer": "^24.31.0"
+  }
+}

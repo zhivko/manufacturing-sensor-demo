@@ -1,0 +1,5 @@
+# Requirements for AWS Glue Crawler Python Script
+# Install with: pip install -r requirements.txt
+
+boto3>=1.26.0
+botocore>=1.29.0
